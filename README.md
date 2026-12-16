@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://alexlukyanets.com/"><img src="./assets/link-site.svg" width="24%" alt="Website: alexlukyanets.com"></a>
-  <a href="https://wa.me/34600595224"><img src="./assets/link-whatsapp.svg" width="24%" alt="Whatsapp: message me"></a>
+  <a href="https://wa.me/34624749129"><img src="./assets/link-whatsapp.svg" width="24%" alt="Whatsapp: message me"></a>
   <a href="https://t.me/lukyanetsalex"><img src="./assets/link-telegram.svg" width="24%" alt="Telegram: @lukyanetsalex"></a>
   <a href="https://www.linkedin.com/in/alexandr-lukyanets/"><img src="./assets/link-linkedin.svg" width="24%" alt="Linkedin: alexandr-lukyanets"></a>
 </p>
